@@ -5,31 +5,21 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 const experiences = [
   {
-    company: "Theransol",
-    role: "Full Stack AI Engineer (Remote)",
-    duration: "Aug 2025 - Present",
-    location: "Pakistan",
-    highlights: ["Python", "FastAPI", "AWS Bedrock", "OpenAI GPT", "SentenceTransformers", "pgvector", "DynamoDB", "Redis", "Celery", "Express.js"],
-    description: [
-      "Worked on a psychology-based assessment platform, handling backend development in Express.js.",
-      "Collaborated with a React developer and built a Python-based audio streaming service.",
-      "Built an AI-powered matchmaking and reciprocity platform using Python, FastAPI, AWS Bedrock, OpenAI GPT, and SentenceTransformers to generate user personas and perform semantic matching.",
-      "Designed and implemented a scalable backend architecture using PostgreSQL (pgvector), DynamoDB, Redis, and Celery for asynchronous AI workflows.",
-      "Developed a bidirectional matching engine with reciprocal updates and AI-generated explanations, improving match relevance and transparency.",
-      "Implemented a feedback-driven learning loop using sentiment analysis to continuously refine vector embeddings and improve match quality.",
-      "Managed deployment and cloud infrastructure on AWS, including EC2, ECS, Lambda, IAM, and networking configuration."
-    ]
-  },
-  {
     company: "DnD Soul",
-    role: "AI Engineer (Remote)",
-    duration: "Oct 2024 - Aug 2025",
-    location: "UAE",
-    highlights: ["Python", "Computer Vision", "YOLO", "AWS Bedrock LLMs", "Microservices", "Real-Time Systems"],
+    role: "AI Engineer",
+    duration: "Oct 2024 - Present",
+    location: "UAE (Remote from Lahore)",
+    highlights: ["Python", "FastAPI", "AWS Bedrock", "OpenAI GPT", "SentenceTransformers", "PostgreSQL", "DynamoDB", "Redis", "Celery", "YOLO", "AWS ECS / Lambda", "Express.js"],
     description: [
-      "Designed and implemented a scalable computer vision data pipeline in Python that automates the ingestion, normalization, and unification of diverse aerial datasets (e.g., VisDrone, xView) into standard YOLO format, saving hours of dataset prep.",
-      "Seamlessly integrated the unified aerial object detection model into the core infrastructure, delivering a scalable AI microservice that reduced manual threat analysis time and provided real-time situational awareness.",
-      "Engineered a search-and-analysis subsystem where users can query battlefield data by location/time, using AWS Bedrock LLMs to perform semantic scene labeling and produce natural language summaries of retrieved intelligence."
+      "Architected and built an AI-powered matchmaking and reciprocity platform using Python, FastAPI, AWS Bedrock foundation models, OpenAI GPT, and SentenceTransformers to generate user personas and perform semantic matching.",
+      "Designed a scalable backend on PostgreSQL, DynamoDB, Redis, and Celery to run asynchronous AI workflows reliably at scale.",
+      "Developed a bidirectional matching engine with reciprocal updates and AI-generated explanations, improving match relevance and transparency for end users.",
+      "Implemented a feedback-driven learning loop using sentiment analysis to continuously refine vector embeddings and improve match quality over time.",
+      "Owned deployment and cloud infrastructure on AWS (EC2, ECS, Lambda, IAM, networking), defining deployment strategies for GPU- and LLM-heavy workloads.",
+      "Designed a scalable computer vision data pipeline that ingests, normalizes, and unifies diverse aerial datasets (VisDrone, xView) into a standardized YOLO-compatible format, significantly reducing data preparation time and enabling multi-source model training.",
+      "Shipped the unified aerial object detection model as a scalable AI microservice, automating threat identification and providing real-time situational awareness across diverse ISR feeds.",
+      "Engineered a search-and-analysis subsystem where users query battlefield data by location and time, triggering an AWS Bedrock LLM workflow for semantic scene labeling and natural-language intelligence summaries.",
+      "Led backend development in Express.js for a psychology-based assessment platform, and drove technical design reviews and code quality standards across AI projects."
     ]
   },
   {
@@ -37,11 +27,11 @@ const experiences = [
     role: "Full Stack Engineer (Remote)",
     duration: "Jun 2024 - Oct 2024",
     location: "Estonia",
-    highlights: ["Django", "React.js", "AWS S3", "Revolut API", "Twilio WhatsApp", "Kanban System"],
+    highlights: ["Django", "React.js", "PostgreSQL", "AWS S3", "Revolut API", "Twilio WhatsApp", "Workflow Automation"],
     description: [
-      "Developed and maintained a robust insurance platform using Django and React.js, handling complex data models for policies, quotes, and subscriptions.",
-      "Designed a scalable architecture integrating multiple external services including AWS S3 for storage, Revolut for payments, and Twilio WhatsApp for real-time communication.",
-      "Implemented a custom Kanban-style workflow system to streamline lead management and policy processing workflows."
+      "Developed and maintained an insurance platform using Django and React.js, modelling complex domain data for policies, quotes, and subscriptions.",
+      "Designed a service-oriented architecture integrating AWS S3 for document storage, Revolut for payments, and Twilio WhatsApp for real-time customer communication.",
+      "Implemented a custom Kanban-style workflow system to streamline lead management and policy processing for the operations team."
     ]
   },
   {
@@ -49,13 +39,13 @@ const experiences = [
     role: "Senior Software Engineer",
     duration: "Sep 2022 - May 2024",
     location: "Lahore, Pakistan",
-    highlights: ["Ruby on Rails", "Python", "FastAPI", "Nest.js", "WebSockets", "AWS Migration", "Crypto Bets"],
+    highlights: ["Python", "FastAPI", "Nest.js", "Node.js", "Ruby on Rails", "SocketCluster", "React.js", "AWS Migration", "Crypto Payments"],
     description: [
-      "Built an interactive ERP system using Ruby on Rails.",
-      "Led backend development using Python and FastAPI for a gaming platform, developing a high-concurrency engine that enabled cryptocurrency and fiat bets across various multiplayer crash games.",
-      "Integrated microservices with Nest.js to support real-time chatting, crypto user wallet management, and secure fiat currency transactions.",
-      "Managed integrations with Node.js, SocketCluster, and React.js to enhance overall user experience.",
-      "Collaborated with DevOps engineers to set up and migrate the backend infrastructure from Heroku to AWS."
+      "Led backend development in Python and FastAPI for BCW.CLUB, a real-money gaming platform supporting crypto and fiat bets across Crash, Limbo, Keno, Mines, Dice, and Plinko games.",
+      "Integrated microservices with the Nest.js backend for real-time chat, crypto wallet management, and secure handling of fiat currency transactions.",
+      "Managed integrations across Nest.js, PHP, Node.js, SocketCluster WebSockets, and React.js to deliver a low-latency, real-time user experience.",
+      "Partnered with DevOps engineers to plan and execute the migration of backend infrastructure from Heroku to AWS.",
+      "Built an interactive ERP system using Ruby on Rails, and mentored junior engineers through code reviews and pairing sessions."
     ]
   },
   {
@@ -63,11 +53,11 @@ const experiences = [
     role: "Full Stack Developer",
     duration: "Jan 2021 - Aug 2022",
     location: "Lahore, Pakistan",
-    highlights: ["React Native", "Django", "MQTT", "WebSockets", "IoT Vending", "Telematics"],
+    highlights: ["React Native", "Django", "MQTT", "WebSockets", "IoT", "HealthTech"],
     description: [
-      "Developed a React Native mobile app for Wonder Women's ASANI project, enabling vending machines to dispense hygienic items digitally.",
-      "Implemented backend for user management and admin portal using Django.",
-      "Integrated MQTT, WebSockets, and socket-based connections to facilitate secure and real-time payment processing, item dispensing, and locking/unlocking mechanisms for field maintenance."
+      "Developed the React Native mobile app for the ASANI project, enabling IoT vending machines to dispense hygiene products digitally.",
+      "Implemented the Django backend for user management and the admin portal, and contributed to the Asani Health Care platform.",
+      "Integrated MQTT, WebSockets, and socket-based connections for secure, real-time payment processing, item dispensing, and remote locking/unlocking of machines for maintenance."
     ]
   },
   {
@@ -75,12 +65,12 @@ const experiences = [
     role: "Python Developer",
     duration: "Apr 2018 - Dec 2020",
     location: "Lahore, Pakistan",
-    highlights: ["Python", "Django", "TensorFlow", "CNN", "REST APIs", "AI Classification"],
+    highlights: ["Python", "Django", "TensorFlow", "CNN", "REST APIs", "Machine Learning"],
     description: [
-      "Worked on an AI developers only freelancing website using Django.",
+      "Built an AI-developers-only freelancing marketplace using Django.",
       "Developed and maintained AI applications using Python and ML libraries.",
       "Implemented RESTful APIs for seamless integration with third-party services.",
-      "Implemented an X-ray classification tool using CNN and TensorFlow."
+      "Implemented an X-ray image classification tool using CNNs and TensorFlow."
     ]
   }
 ];
@@ -91,7 +81,7 @@ export function ExperienceSection() {
       <div className="container mx-auto px-6">
         <SectionHeading 
           title="Experience" 
-          subtitle="My professional journey across high-growth startups and tech companies." 
+          subtitle="8+ years shipping production systems across AI, gaming, fintech, IoT, healthcare, and marketplace products." 
         />
 
         <div className="max-w-4xl mx-auto relative">

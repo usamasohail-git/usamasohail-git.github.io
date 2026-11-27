@@ -17,11 +17,11 @@ export function Footer() {
               Usama <span className="text-blue-500">Sohail.</span>
             </Link>
             <p className="text-gray-400 max-w-sm mb-6">
-              Full Stack and AI Engineer building scalable web platforms, AI systems, and real-time applications.
+              Full Stack &amp; AI Engineer with 8+ years of experience building scalable platforms, LLM-powered systems, and real-time applications.
             </p>
             <div className="flex items-center gap-4 text-gray-400">
               <a href="https://github.com/usamasohail-git" className="hover:text-white transition-colors"><Github className="w-5 h-5" /></a>
-              <a href="https://www.linkedin.com/in/m-usamasohail/" className="hover:text-white transition-colors"><Linkedin className="w-5 h-5" /></a>
+              <a href="https://www.linkedin.com/in/usamasohail905/" className="hover:text-white transition-colors"><Linkedin className="w-5 h-5" /></a>
               <a href="mailto:usamasohail905@gmail.com" className="hover:text-white transition-colors"><Mail className="w-5 h-5" /></a>
             </div>
           </div>

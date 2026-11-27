@@ -7,21 +7,18 @@ import { Quote } from "lucide-react";
 const testimonials = [
   {
     content: "Usama architected our entire AI matching platform from the ground up. His deep knowledge of LLMs and PostgreSQL vector databases allowed us to launch months ahead of schedule. Truly a 10x engineer.",
-    author: "Sarah Jenkins",
-    role: "CTO, Theransol",
-    avatar: "https://i.pravatar.cc/150?u=sarah"
+    author: "Muhammad Faheem",
+    role: "CTO, DnD Soul"
   },
   {
-    content: "Working with Usama was a game-changer for our education platform. He seamlessly integrated complex AI tutor workflows into our Next.js architecture while maintaining incredible performance metrics.",
-    author: "David Chen",
-    role: "Founder, Machine Learners",
-    avatar: "https://i.pravatar.cc/150?u=david"
+    content: "Usama took ownership of our insurance platform and handled complex policy, quote, and subscription logic in Django and React with ease. He integrated Revolut payments, Twilio WhatsApp, and AWS S3 cleanly, and the Kanban workflow he built made our lead and policy processing much smoother.",
+    author: "Kamal Ejaz",
+    role: "Founder, Machine Learners"
   },
   {
     content: "The backend infrastructure Usama built for our high-concurrency gaming platform handled massive scale during our launch without breaking a sweat. His code is clean, testable, and robust.",
-    author: "Alex Mercer",
-    role: "VP Engineering, SocialB.Digital",
-    avatar: "https://i.pravatar.cc/150?u=alex"
+    author: "Muhammad Umair",
+    role: "CEO, SocialB.Digital"
   }
 ];
 
@@ -51,11 +48,6 @@ export function TestimonialsSection() {
               </p>
               
               <div className="flex items-center gap-4 relative z-10">
-                <img 
-                  src={testimonial.avatar} 
-                  alt={testimonial.author} 
-                  className="w-12 h-12 rounded-full border-2 border-white/10"
-                />
                 <div>
                   <h4 className="text-white font-bold">{testimonial.author}</h4>
                   <p className="text-blue-400 text-sm font-medium">{testimonial.role}</p>

@@ -42,8 +42,8 @@ export function ContactSection() {
               
               <div className="space-y-6">
                 <ContactItem icon={<Mail />} title="Email" value="usamasohail905@gmail.com" />
-                <ContactItem icon={<Phone />} title="Phone" value="+923035189377" />
-                <ContactItem icon={<Linkedin />} title="LinkedIn" value="linkedin.com/in/m-usamasohail" />
+                <ContactItem icon={<Phone />} title="Phone" value="+92 303 5189377" />
+                <ContactItem icon={<Linkedin />} title="LinkedIn" value="linkedin.com/in/usamasohail905" />
                 <ContactItem icon={<Github />} title="Github" value="github.com/usamasohail-git" />
               </div>
             </div>

@@ -8,10 +8,10 @@ import { Github, Linkedin } from "@/components/ui/icons";
 import { Button } from "@/components/ui/Button";
 
 const titles = [
-  "Full Stack Engineer",
-  "AI Engineer",
-  "Backend Architect",
-  "Python Developer",
+  "Full Stack & AI Engineer",
+  "LLM Applications Engineer",
+  "Backend Systems Architect",
+  "Cloud Solutions Engineer",
 ];
 
 export function HeroSection() {
@@ -63,7 +63,7 @@ export function HeroSection() {
               </div>
 
               <p className="text-gray-400 max-w-xl mx-auto lg:mx-0 mb-8 text-lg">
-                Building scalable AI systems and web platforms using Python, FastAPI, PostgreSQL (pgvector), Redis, Celery, and LLMs. Turning complex problems into elegant solutions.
+                8+ years building scalable web platforms, distributed backends, and LLM-powered products with Python, FastAPI, Django, React, and AWS. I design systems that hold up in production.
               </p>
 
               {/* Action Buttons */}
@@ -77,7 +77,7 @@ export function HeroSection() {
               {/* Social Links */}
               <div className="flex items-center justify-center lg:justify-start gap-6">
                 <SocialLink href="https://github.com/usamasohail-git" icon={<Github />} />
-                <SocialLink href="https://www.linkedin.com/in/m-usamasohail/" icon={<Linkedin />} />
+                <SocialLink href="https://www.linkedin.com/in/usamasohail905/" icon={<Linkedin />} />
                 <SocialLink href="mailto:usamasohail905@gmail.com" icon={<Mail />} />
               </div>
             </motion.div>

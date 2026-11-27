@@ -5,17 +5,17 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Code2, Database, BrainCircuit, Rocket } from "lucide-react";
 
 const stats = [
-  { label: "Years Experience", value: "7+" },
-  { label: "Projects Completed", value: "40+" },
-  { label: "Technologies Used", value: "25+" },
-  { label: "Industries Served", value: "5+" },
+  { label: "Years Experience", value: "8+" },
+  { label: "Products Shipped", value: "40+" },
+  { label: "Technologies", value: "30+" },
+  { label: "Industries Served", value: "8" },
 ];
 
 const interests = [
-  { icon: <BrainCircuit className="w-6 h-6" />, title: "AI Integration", desc: "Building intelligent agents and matching systems using LLMs and vector search." },
-  { icon: <Rocket className="w-6 h-6" />, title: "Scalable Architecture", desc: "Designing robust backend systems capable of handling millions of requests." },
-  { icon: <Code2 className="w-6 h-6" />, title: "Modern Web", desc: "Crafting beautiful, responsive, and dynamic user interfaces with Next.js." },
-  { icon: <Database className="w-6 h-6" />, title: "Data Engineering", desc: "Optimizing database queries and managing real-time data pipelines." },
+  { icon: <BrainCircuit className="w-6 h-6" />, title: "AI & LLM Systems", desc: "Production LLM applications, semantic matching, embeddings, and computer vision pipelines on AWS Bedrock and OpenAI." },
+  { icon: <Rocket className="w-6 h-6" />, title: "Distributed Backends", desc: "Async, event-driven services with FastAPI, Django, Nest.js, Celery, and Redis that stay reliable under load." },
+  { icon: <Code2 className="w-6 h-6" />, title: "Full Stack Product", desc: "End-to-end delivery from React and React Native frontends to payments, admin portals, and integrations." },
+  { icon: <Database className="w-6 h-6" />, title: "Cloud & Real-Time", desc: "AWS infrastructure (EC2, ECS, Lambda), Docker, WebSockets, and MQTT for real-time and IoT workloads." },
 ];
 
 export function AboutSection() {
@@ -24,7 +24,7 @@ export function AboutSection() {
       <div className="container mx-auto px-6">
         <SectionHeading 
           title="About Me" 
-          subtitle="Passionate about building AI-driven platforms and scalable backend architectures." 
+          subtitle="8+ years turning complex product ideas into reliable, scalable software."
         />
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
@@ -36,13 +36,13 @@ export function AboutSection() {
             className="space-y-6 text-gray-300 text-lg leading-relaxed"
           >
             <p>
-              I am a seasoned Software Engineer with over 7 years of experience specializing in Python and React. My expertise lies in designing scalable backend architectures, implementing robust design patterns, and integrating Large Language Models (LLMs) to solve complex real-world problems.
+              I&apos;m a Full Stack &amp; AI Engineer with 8+ years of experience designing, building, and running production systems, from scalable web platforms and distributed backends to LLM-powered applications. I&apos;ve shipped products across Web, Mobile, EdTech, IoT, Healthcare, Crypto, Gaming, and Marketplace domains.
             </p>
             <p>
-              In my recent roles, I have focused heavily on the Python ecosystem, building advanced AI pipelines, semantic search engines, and scalable microservices. I have extensive experience implementing database optimization techniques for low-latency queries, alongside leveraging Python's multiprocessing and threading to efficiently manage compute-intensive workloads and concurrent I/O operations. I am deeply passionate about writing clean, maintainable code using proven design patterns and leveraging the latest AI technologies to deliver high-performance solutions.
+              My core stack is Python (FastAPI, Django), TypeScript (Node.js, Nest.js, React, React Native), PostgreSQL, Redis, and AWS. Lately my focus has been AI systems: semantic matching engines built on embeddings and foundation models, computer vision pipelines for aerial object detection, and LLM workflows that turn raw data into natural-language insight. I also handle the infrastructure underneath, including async task queues, containerized deployments on ECS and Lambda, and real-time messaging over WebSockets and MQTT.
             </p>
             <p>
-              Whether it's architecting a scalable backend in Python or crafting dynamic, intuitive frontends with React, my goal is to build beautifully designed, highly functional products that make a genuine impact.
+              I care about owning problems end to end: making architecture decisions, writing clean and maintainable code, mentoring other engineers, and delivering systems that stay reliable long after launch. I hold a BS in Computer Science from the University of Central Punjab, Lahore.
             </p>
           </motion.div>
 

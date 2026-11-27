@@ -16,7 +16,7 @@ const outfit = Outfit({
 
 export const metadata: Metadata = {
   title: "Usama Sohail | Full Stack & AI Engineer",
-  description: "Portfolio of Usama Sohail - Full Stack and AI Engineer specializing in scalable platforms, AI systems, and modern web technologies.",
+  description: "Usama Sohail - Full Stack & AI Engineer with 8+ years of experience building scalable platforms, LLM applications, AI systems, and cloud solutions.",
 };
 
 export default function RootLayout({

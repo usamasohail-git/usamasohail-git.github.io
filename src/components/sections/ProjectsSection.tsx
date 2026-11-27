@@ -6,13 +6,20 @@ import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
-const projects = [
+const projects: {
+  title: string;
+  slug: string;
+  link?: string;
+  description: string;
+  image: string;
+  tags: string[];
+}[] = [
   {
     title: "AI Matching Platform",
     slug: "ai-matching-platform",
-    description: "An advanced system using OpenAI GPT and SentenceTransformers to semantically match entities based on complex multidimensional data.",
+    description: "A bidirectional, AI-driven matchmaking engine using AWS Bedrock, OpenAI GPT, and SentenceTransformers, with explainable matches and a sentiment-driven feedback loop that improves over time.",
     image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800",
-    tags: ["Python", "pgvector", "Redis", "OpenAI"]
+    tags: ["Python", "FastAPI", "AWS Bedrock", "Embeddings", "Celery"]
   },
   {
     title: "Aerial Object Detection & AI Search",
@@ -22,18 +29,20 @@ const projects = [
     tags: ["Python", "YOLO", "AWS Bedrock", "FastAPI"]
   },
   {
-    title: "Gaming Platform",
+    title: "BCW.CLUB Gaming Platform",
     slug: "gaming-platform",
-    description: "High-concurrency betting and gaming infrastructure with cryptocurrency wallet integration and real-time WebSockets.",
+    link: "https://www.bcw.club",
+    description: "Real-money gaming platform with crypto and fiat betting across Crash, Limbo, Keno, Mines, Dice, and Plinko, plus real-time chat and wallet microservices.",
     image: "https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&q=80&w=800",
-    tags: ["React", "WebSockets", "Node.js", "Crypto"]
+    tags: ["FastAPI", "Nest.js", "SocketCluster", "Crypto", "AWS"]
   },
   {
     title: "Wonder Women - Asani IoT Platform",
     slug: "asani-iot-platform",
-    description: "React Native mobile app and real-time device monitoring system for Wonder Women's vending machines via MQTT.",
+    link: "https://wonderwomen.pk",
+    description: "React Native app and Django backend that let IoT vending machines dispense hygiene products digitally, with real-time payments and remote control over MQTT.",
     image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&q=80&w=800",
-    tags: ["React Native", "IoT", "MQTT", "AWS"]
+    tags: ["React Native", "Django", "MQTT", "WebSockets"]
   }
 ];
 
@@ -43,7 +52,7 @@ export function ProjectsSection() {
       <div className="container mx-auto px-6">
         <SectionHeading 
           title="Featured Projects" 
-          subtitle="A selection of high-impact platforms and AI systems I have architected and built." 
+          subtitle="Production platforms and AI systems I have architected, built, and scaled." 
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -82,12 +91,24 @@ export function ProjectsSection() {
                   ))}
                 </div>
 
-                <Link 
-                  href={`/projects/${project.slug}`}
-                  className="inline-flex items-center text-sm font-semibold text-white hover:text-blue-400 transition-colors"
-                >
-                  View Case Study <ArrowUpRight className="ml-1 w-4 h-4" />
-                </Link>
+                <div className="flex flex-wrap items-center gap-6">
+                  <Link 
+                    href={`/projects/${project.slug}`}
+                    className="inline-flex items-center text-sm font-semibold text-white hover:text-blue-400 transition-colors"
+                  >
+                    View Case Study <ArrowUpRight className="ml-1 w-4 h-4" />
+                  </Link>
+                  {project.link && (
+                    <a
+                      href={project.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center text-sm font-semibold text-gray-400 hover:text-blue-400 transition-colors"
+                    >
+                      Live Site <ArrowUpRight className="ml-1 w-4 h-4" />
+                    </a>
+                  )}
+                </div>
               </div>
             </motion.div>
           ))}
